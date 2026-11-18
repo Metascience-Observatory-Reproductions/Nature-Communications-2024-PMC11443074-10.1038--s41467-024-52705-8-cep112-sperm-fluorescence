@@ -41,7 +41,7 @@ y4027  = np.random.normal(25, 10, 60)   # CAFP74, "Y4027",   L99:L158
 - Reproduced at the printed precision (largest difference 4.97 x 10^-6): "Normal" 60 of 60, "Y3937" 57 of 60, "Y4027" 60 of 60 cells.
 - The 3 cells that differ are K113, K118 and K149; see "Y3937: three cells that differ" below.
 - Nothing in the article says the values were simulated.
-- The workbook screen found no other match among its 556 sequences (`screen/workbook_run_meta.json`), and the other 12 columns of Fig. S7 give none (`screen/`).
+- The workbook screen found no other match among its 556 sequences (the screen's run record), and the other 12 columns of Fig. S7 give none (`screen/`).
 
 Run `python replay.py` (NumPy only). It writes `compare.csv` and exits non-zero if a claimed cell fails or the set of unclaimed cells changes. Its last line:
 
