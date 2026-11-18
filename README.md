@@ -12,6 +12,10 @@
 
 Zhang X., Huang G., Jiang T., Meng L., Li T., Zhang G., Wu N., Chen X., Zhao B., Li N., Wu S., Guo J., Zheng R., Ji Z., Xu Z., Wang Z., Deng D., Tan Y., Xu W. "CEP112 coordinates translational regulation of essential fertility genes during spermiogenesis through phase separation in humans and mice." *Nature Communications* 2024; 15: 8465. [doi:10.1038/s41467-024-52705-8](https://doi.org/10.1038/s41467-024-52705-8) · [Europe PMC](https://europepmc.org/article/PMC/PMC11443074).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data file (`41467_2024_52705_MOESM11_ESM.xlsx`), sheet `Figure S7`, holds the points plotted in Supplementary Fig. S7. Panel S7a (rows 5-94) lists "fluorescence itensity" of FSIP2, CAFP61 and CAFP74 for Cep112+/+ and Cep112-/- mouse spermatozoa. Panel S7b (rows 99-158) lists the same three proteins for a "Normal" control and two patient columns. `figure_s7a.csv` and `figure_s7b.csv` transcribe the two panels with the workbook's own headers and row numbers.
@@ -174,7 +178,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported partly by the National Key R&D Program of China (2022YFC2702603 to W.X.), National Natural Science Foundation of China (82371624 to W.X.)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
